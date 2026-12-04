@@ -8,9 +8,15 @@
   </url>
   <url>
     <loc>https://videoshopai.vn/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://videoshopai.vn/blog/video-unbox-san-pham.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://videoshopai.vn/blog/video-quang-cao-cho-shop-me-va-be.html</loc>
