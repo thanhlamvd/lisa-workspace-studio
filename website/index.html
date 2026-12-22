@@ -45,6 +45,12 @@ h3{margin:18px 0 6px}
 .card h3{margin-top:0}
 .price{font-size:26px;font-weight:800;color:var(--blue);margin:6px 0}
 .price small{font-size:14px;color:var(--muted);font-weight:400;white-space:nowrap}
+.login-bar{position:sticky;top:0;z-index:1000;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-bottom:2px solid var(--blue-soft);padding:10px 0;margin:0 -20px;padding-left:20px;padding-right:20px}
+.login-bar .brand-mini{font-weight:800;color:var(--blue);font-size:18px;text-decoration:none}
+.login-btn{display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:11px 24px;text-decoration:none;font-weight:800;font-size:16px;box-shadow:0 2px 8px rgba(30,125,50,.3)}
+.login-btn:hover{background:#156a29}
+.cta-login{display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:12px 26px;text-decoration:none;font-weight:700;font-size:17px;margin:10px 0 0 8px}
+.cta-login:hover{background:#156a29}
 .topnav{text-align:center;margin:18px 0 0;font-size:15px}
 .topnav a{color:var(--blue);font-weight:600;text-decoration:none;margin:0 10px}
 .topnav a:hover{text-decoration:underline}
@@ -153,7 +159,7 @@ form.order textarea{min-height:84px;resize:vertical}
 #chat-first input{flex:1;min-width:0}
 @media (max-width:560px){
   h1{font-size:28px}
-  .cta,.cta-ghost,.btn{display:block;text-align:center;margin-left:0;margin-right:0}
+  .cta,.cta-ghost,.cta-login,.btn{display:block;text-align:center;margin-left:0;margin-right:0}
   .cta-ghost{margin-top:10px}
 }
 /* --- Giọng đọc --- */
@@ -166,12 +172,13 @@ form.order .voice-box .voice-note{font-size:14px;color:var(--muted);margin:6px 0
 </style>
 </head>
 <body>
+<div class="login-bar"><a class="brand-mini" href="index.html">VideoShop AI</a><a class="login-btn" href="dashboard.html">Đăng nhập</a></div>
 <header>
 <picture><source srcset="images/cover.webp" type="image/webp"><img class="hero-banner" src="images/cover.jpg" alt="VideoShop AI — Video ngắn bán hàng cho shop nhỏ" width="1200" height="456" fetchpriority="high"></picture>
 <div class="brand"><picture><source srcset="images/logo.webp" type="image/webp"><img src="images/logo.jpg" alt="Logo VideoShop AI" width="144" height="144"></picture><h1>VideoShop AI</h1></div>
 <p class="tagline">Video ngắn bán hàng cho shop nhỏ — làm đều mỗi ngày, không cần quay, không cần người mẫu</p>
 <p>Bạn chỉ cần gửi ảnh sản phẩm. Chúng tôi lo từ nghiên cứu trend, viết kịch bản, giọng đọc AI, dựng video, phụ đề tới hướng dẫn đăng.</p>
-<p><a class="cta" href="#dat-hang">Đặt hàng ngay</a> <a class="cta-ghost" href="#bang-gia">Xem bảng giá</a></p>
+<p><a class="cta" href="#dat-hang">Đặt hàng ngay</a> <a class="cta-ghost" href="#bang-gia">Xem bảng giá</a> <a class="cta-login" href="dashboard.html">Đăng nhập</a></p>
 <p style="color:var(--muted);font-size:14px">5 shop đầu tiên được tặng 1 video miễn phí — để bạn xem chất lượng trước khi quyết định.</p>
 <nav class="topnav"><a href="index.html">Trang chủ</a> · <a href="#bang-gia">Bảng giá</a> · <a href="#dat-hang">Đặt hàng</a> · <a href="dashboard.html">Đăng nhập &amp; kết nối TikTok</a> · <a href="blog/">Blog</a> · <a href="ho-tro.html">Hỗ trợ</a></nav>
 </header>
